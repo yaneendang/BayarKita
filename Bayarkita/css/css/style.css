@@ -1,0 +1,43 @@
+.tab-btn.active {
+  background-color: rgba(255, 255, 255, 0.22);
+  font-weight: 600;
+}
+
+.sample-btn {
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+}
+
+.sample-btn:hover {
+  border-color: #0d9488;
+  color: #0f766e;
+  background-color: #f0fdfa;
+}
+
+.method-btn.active,
+.nom-btn.active,
+.provider-card.active,
+.pkg-card.active {
+  border-color: #0d9488;
+  background-color: #f0fdfa;
+  color: #0f766e;
+  font-weight: 600;
+}
+
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+  #receiptModal,
+  #receiptModal * {
+    visibility: visible !important;
+  }
+  #receiptModal {
+    position: static !important;
+    background: #fff !important;
+    padding: 0 !important;
+  }
+  #receiptModal button {
+    display: none !important;
+  }
+}
